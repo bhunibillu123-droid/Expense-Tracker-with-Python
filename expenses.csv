@@ -1,0 +1,5 @@
+date,type,name,amount,category
+2026-12-28,Income,1,10000.0,
+2026-12-28,Income,Scholarship,10000.0,Education
+2026-12-28,Expense,Lunch,120.0,Food
+2026-12-28,Expense,Bus,50.0,Travel
